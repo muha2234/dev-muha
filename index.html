@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delicious Foods - Online Food Delivery</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        <div class="logo">Delicious Foods</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart.html">Cart <span id="cart-count">0</span></a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section id="home">
+            <div class="hero">
+                <h1>Welcome to Delicious Foods</h1>
+                <p>Fresh and tasty meals delivered to your doorstep!</p>
+                <button onclick="window.location.href='menu.html'">Order Now</button>
+            </div>
+        </section>
+    </main>
+
+    <section id="featured">
+        <h2>Featured Dishes</h2>
+        <div class="menu-container">
+            <div class="menu-item">
+                <img src="burger.jpg" alt="Burger">
+                <h3>Deluxe Burger</h3>
+                <p>$7.99</p>
+                <button onclick="addToCart('Deluxe Burger', 7.99)">Add to Cart</button>
+            </div>
+            <div class="menu-item">
+                <img src="pizza.jpg" alt="Pizza">
+                <h3>Cheese Pizza</h3>
+                <p>$9.99</p>
+                <button onclick="addToCart('Cheese Pizza', 9.99)">Add to Cart</button>
+            </div>
+            <div class="menu-item">
+                <img src="pasta.jpg" alt="Pasta">
+                <h3>Italian Pasta</h3>
+                <p>$8.49</p>
+                <button onclick="addToCart('Italian Pasta', 8.49)">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works">
+        <h2>How It Works</h2>
+        <div class="steps">
+            <div class="step">
+                <i class="fas fa-search"></i>
+                <h4>Browse Menu</h4>
+                <p>Choose from a variety of delicious meals.</p>
+            </div>
+            <div class="step">
+                <i class="fas fa-shopping-cart"></i>
+                <h4>Order & Pay</h4>
+                <p>Secure online payment with fast checkout.</p>
+            </div>
+            <div class="step">
+                <i class="fas fa-truck"></i>
+                <h4>Fast Delivery</h4>
+                <p>Enjoy fresh meals delivered in no time!</p>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <p>&copy; 2025 Delicious Foods. All rights reserved.</p>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
